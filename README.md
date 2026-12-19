@@ -2,4 +2,4 @@
 
 
 > Langague:
-`HTML` `CSS` `JS` `Java` `PHP` `NodeJs` `mcfunction` `Lua` `C#` `Typescript`
+`HTML` `CSS` `JS` `Java` `PHP` `NodeJs` `mcfunction` `Lua` `C#` `Typescript` `Python`
